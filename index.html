@@ -1,0 +1,568 @@
+<!doctype html>
+<html lang="en" data-mode="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>InnoLite Technologies | Hands-on AI, Robotics &amp; Software Training in Madurai</title>
+  <meta name="description" content="Practical technology education in AI, Robotics, ROS 2, Drone Technology, Embedded Systems, and Software Development for students, professionals, and institutions in Madurai.">
+  <script>
+    document.documentElement.classList.add('js');
+    try {
+      var m = localStorage.getItem('innolite-theme');
+      if (m === 'light' || m === 'dark') document.documentElement.dataset.mode = m;
+    } catch (e) {}
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="./assets/innolite/innolite-logo-160.png">
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="#main" aria-label="InnoLite Technologies home">
+        <img class="brand__mark" src="./assets/innolite/innolite-logo-160.png" width="36" height="36" alt="">
+        <span>InnoLite Technologies</span>
+      </a>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#courses">Programs</a></li>
+          <li><a href="#audience">Teams</a></li>
+          <li><a href="#workflow">Methodology</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Switch to light mode" title="Switch to light mode">
+          <svg data-icon="moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+          </svg>
+          <svg data-icon="sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/>
+          </svg>
+        </button>
+
+        <a class="btn btn--nav" href="#contact">Enquire now</a>
+
+        <button class="icon-toggle menu-btn" type="button" data-menu-open aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobile-drawer" data-mobile-drawer hidden role="dialog" aria-modal="true" aria-label="Site navigation">
+    <div class="mobile-drawer__top">
+      <a class="brand" href="#main" aria-label="InnoLite Technologies home">
+        <img class="brand__mark" src="./assets/innolite/innolite-logo-160.png" width="36" height="36" alt="">
+        <span>InnoLite Technologies</span>
+      </a>
+      <button class="icon-toggle" type="button" data-menu-close aria-label="Close menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <path d="M18 6 6 18"/><path d="m6 6 12 12"/>
+        </svg>
+      </button>
+    </div>
+
+    <ul class="mobile-drawer__nav">
+      <li><a href="#about">About</a></li>
+      <li><a href="#courses">Programs</a></li>
+      <li><a href="#audience">Teams</a></li>
+      <li><a href="#workflow">Methodology</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#contact">Enquire</a></li>
+    </ul>
+
+    <div class="mobile-drawer__actions">
+      <a class="btn" href="#contact">Enquire now</a>
+    </div>
+  </div>
+
+  <main id="main">
+    <section class="hero" id="hero">
+      <div class="container hero__grid">
+        <div class="hero__header">
+          <span class="hero__badge" role="status">Madurai Engineering Labs, Cohort 2026</span>
+          <h1 class="hero__title">Madurai engineering labs for AI and robotics</h1>
+          <p class="hero__lead">Eleven practical tracks in ROS 2, embedded systems, drones and software.</p>
+          <div class="hero__actions">
+            <a class="btn" href="#courses">
+              <span>Explore 11 programs</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+              </svg>
+            </a>
+            <a class="btn btn--quiet" href="#about">View lab facilities</a>
+          </div>
+        </div>
+
+        <div class="hero-bento">
+          <figure class="photo-slot hero-bento__stage">
+            <img src="./assets/innolite/drone-assembly.webp" width="612" height="408" alt="Hands assembling and testing an electronic drone frame and wiring harness" fetchpriority="high">
+            <figcaption class="hero-bento__overlay">
+              <span class="hero-bento__spec">Hardware stack: ROS 2, Gazebo, Arduino, Custom PCBs</span>
+            </figcaption>
+          </figure>
+
+          <div class="hero-preview" data-hero-preview>
+            <div class="hero-preview__tabs" role="tablist" aria-label="Featured lab tracks">
+              <button class="hero-preview__tab" type="button" role="tab" aria-selected="true" data-preview-id="ros-2">ROS 2</button>
+              <button class="hero-preview__tab" type="button" role="tab" aria-selected="false" data-preview-id="ai">AI</button>
+              <button class="hero-preview__tab" type="button" role="tab" aria-selected="false" data-preview-id="drone">Drones</button>
+            </div>
+            <div class="hero-preview__body">
+              <div class="hero-preview__title" data-preview-title>ROS 2 Robotics</div>
+              <p class="hero-preview__desc" data-preview-desc>Autonomous robot navigation with nodes, topics, sensors and simulation.</p>
+              <p class="hero-preview__meta" data-preview-meta>8 weeks, Gazebo &amp; Nav2, Hands-on hardware</p>
+            </div>
+            <a class="hero-preview__link" href="#courses">
+              <span>View all 11 tracks</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--band" id="about">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-head__title">Madurai lab training beyond classroom slides</h2>
+          <p class="section-head__lead">Applied training for students, working engineers and academic teams.</p>
+        </div>
+
+        <div class="about-bento">
+          <div class="about-bento__prose">
+            <div>
+              <p>Learners build hardware, train AI and test code in Anna Nagar, Madurai.</p>
+            </div>
+
+            <dl class="about-bento__points">
+              <div>
+                <dt>Portfolio output</dt>
+                <dd>Deployable software and hardware.</dd>
+              </div>
+              <div>
+                <dt>Practitioner mentors</dt>
+                <dd>Guided by working engineers.</dd>
+              </div>
+              <div>
+                <dt>Certification</dt>
+                <dd>Verified program credentials.</dd>
+              </div>
+              <div>
+                <dt>Startup prototyping</dt>
+                <dd>Lab support for product ideas.</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="about-bento__media">
+            <figure class="photo-slot about-bento__photo">
+              <img src="./assets/photos/canoscan-5600f-main-pcb-top-view-1920.jpg" width="1920" height="1401" alt="Green printed circuit board with integrated circuits and capacitors" loading="lazy">
+            </figure>
+            <p class="caption">Madurai hardware and software lab.</p>
+          </div>
+        </div>
+
+        <div class="stats">
+          <div>
+            <span class="stats__val">11</span>
+            <p class="stats__label">Active technical tracks</p>
+          </div>
+          <div>
+            <span class="stats__val">4 to 8 weeks</span>
+            <p class="stats__label">Modular duration</p>
+          </div>
+          <div>
+            <span class="stats__val">200+</span>
+            <p class="stats__label">Learners trained</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--wide" id="courses">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-head__title">Eleven tracks from ROS 2 to AI</h2>
+          <p class="section-head__lead">Filter by domain, inspect a brief or enquire.</p>
+        </div>
+
+        <div class="course-filters" role="group" aria-label="Filter programs by category">
+          <button class="filter-btn" type="button" data-course-filter="all" aria-pressed="true">All (11)</button>
+          <button class="filter-btn" type="button" data-course-filter="ai" aria-pressed="false">AI &amp; data (2)</button>
+          <button class="filter-btn" type="button" data-course-filter="robotics" aria-pressed="false">Robotics (4)</button>
+          <button class="filter-btn" type="button" data-course-filter="software" aria-pressed="false">Software (5)</button>
+        </div>
+
+        <div class="course-grid" data-course-grid data-filter="all">
+          <noscript>Enable JavaScript to filter tracks or select one below.</noscript>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--band" id="audience">
+      <div class="container" data-audience-switch>
+        <div class="section-head">
+          <h2 class="section-head__title">Built for students, engineers and faculty</h2>
+          <p class="section-head__lead">Switch between student career prep and institutional training.</p>
+        </div>
+
+        <div class="audience-tabs" role="tablist" aria-label="Audience focus">
+          <button class="audience-tab" type="button" role="tab" id="tab-students" aria-controls="panel-students" aria-selected="true">Students</button>
+          <button class="audience-tab" type="button" role="tab" id="tab-professionals" aria-controls="panel-professionals" aria-selected="false" tabindex="-1">Professionals &amp; teams</button>
+        </div>
+
+        <div class="audience-panel" role="tabpanel" id="panel-students" aria-labelledby="tab-students">
+          <div class="audience-grid">
+            <article class="audience-tile">
+              <h3>Industry curriculum</h3>
+              <p>Python, ROS 2, React and Flutter.</p>
+            </article>
+            <article class="audience-tile">
+              <h3>Hands-on sessions</h3>
+              <p>Code, circuits and builds every class.</p>
+            </article>
+            <article class="audience-tile">
+              <h3>Portfolio projects</h3>
+              <p>Deployable systems for technical review.</p>
+            </article>
+            <article class="audience-tile">
+              <h3>Career guidance</h3>
+              <p>Resumes, mock interviews and certificates.</p>
+            </article>
+          </div>
+
+          <div class="audience-media">
+            <figure class="photo-slot audience-media__photo">
+              <img src="./assets/photos/silicon-chip-from-a-computer-laser-mouse-under-a-microscope--1920.jpg" width="1920" height="1277" alt="Microscope view of a silicon integrated circuit die with gold and teal traces" loading="lazy">
+            </figure>
+            <p class="caption">Hardware and semiconductor labs in Madurai.</p>
+          </div>
+        </div>
+
+        <div class="audience-panel" role="tabpanel" id="panel-professionals" aria-labelledby="tab-professionals" hidden>
+          <div class="audience-grid">
+            <article class="audience-tile">
+              <h3>Applied upskilling</h3>
+              <p>4 to 8 week modules in AI and ROS 2.</p>
+            </article>
+            <article class="audience-tile">
+              <h3>Practitioner mentors</h3>
+              <p>Led by working engineers.</p>
+            </article>
+            <article class="audience-tile">
+              <h3>Prototype support</h3>
+              <p>Lab time for hardware and software builds.</p>
+            </article>
+            <article class="audience-tile">
+              <h3>Academic workshops</h3>
+              <p>Formats for college departments.</p>
+            </article>
+          </div>
+
+          <div class="audience-media">
+            <figure class="photo-slot audience-media__photo">
+              <img src="./assets/photos/asus-rog-strix-g15-g513qy-hq012t-top-keyboard-wasd-pnr-0888-1920.jpg" width="1920" height="1297" alt="Backlit engineering laptop keyboard in low-light lab setting" loading="lazy">
+            </figure>
+            <p class="caption">Software and AI lab stations.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="workflow">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-head__title">From track choice to capstone build</h2>
+          <p class="section-head__lead">Four stages from selection to project delivery.</p>
+        </div>
+
+        <ol class="workflow-list">
+          <li>
+            <h3>Choose a track</h3>
+            <p>Pick from eleven technical modules.</p>
+          </li>
+          <li>
+            <h3>Learn by building</h3>
+            <p>Build code and hardware daily.</p>
+          </li>
+          <li>
+            <h3>Ship a capstone</h3>
+            <p>Finish a working demonstration build.</p>
+          </li>
+          <li>
+            <h3>Certify and advance</h3>
+            <p>Complete certification and interview prep.</p>
+          </li>
+        </ol>
+
+        <div class="stack-block">
+          <h3 class="stack-block__title">Core toolchains</h3>
+          <ul class="stack-grid">
+            <li class="stack-item"><img src="./assets/tech/python.svg" width="24" height="24" alt="" loading="lazy"><span>Python</span></li>
+            <li class="stack-item"><img src="./assets/tech/java.svg" width="24" height="24" alt="" loading="lazy"><span>Java</span></li>
+            <li class="stack-item"><img src="./assets/tech/react.svg" width="24" height="24" alt="" loading="lazy"><span>React</span></li>
+            <li class="stack-item"><img src="./assets/tech/arduino.svg" width="24" height="24" alt="" loading="lazy"><span>Arduino</span></li>
+            <li class="stack-item"><img src="./assets/tech/tensorflow.svg" width="24" height="24" alt="" loading="lazy"><span>TensorFlow</span></li>
+            <li class="stack-item"><img src="./assets/tech/powerbi.svg" width="24" height="24" alt="" loading="lazy"><span>Power BI</span></li>
+            <li class="stack-item"><img src="./assets/tech/figma.svg" width="24" height="24" alt="" loading="lazy"><span>Figma</span></li>
+            <li class="stack-item"><img src="./assets/tech/flutter.svg" width="24" height="24" alt="" loading="lazy"><span>Flutter</span></li>
+            <li class="stack-item"><img src="./assets/tech/nodejs.svg" width="24" height="24" alt="" loading="lazy"><span>Node.js</span></li>
+            <li class="stack-item"><img src="./assets/tech/raspberrypi.svg" width="24" height="24" alt="" loading="lazy"><span>Raspberry Pi</span></li>
+            <li class="stack-item"><img class="stack-item__onlight" src="./assets/tech/ros.svg" width="24" height="24" alt="" loading="lazy"><span>ROS 2</span></li>
+            <li class="stack-item"><img src="./assets/tech/gazebo.svg" width="24" height="24" alt="" loading="lazy"><span>Gazebo</span></li>
+            <li class="stack-item">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M12 3 4 7.5v9L12 21l8-4.5v-9L12 3Z"/><path d="M12 12v9"/><path d="m12 12 8-4.5"/><path d="m12 12-8-4.5"/>
+              </svg>
+              <span>SOLIDWORKS</span>
+            </li>
+            <li class="stack-item"><img src="./assets/innolite/slam.svg" width="24" height="24" alt="" loading="lazy"><span>SLAM</span></li>
+            <li class="stack-item"><img src="./assets/innolite/nav2.png" width="24" height="24" alt="" loading="lazy"><span>Nav2</span></li>
+            <li class="stack-item">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="m8 18-6-6 6-6"/><path d="m16 6 6 6-6 6"/>
+              </svg>
+              <span>HTML &amp; CSS</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--band" id="faq">
+      <div class="container">
+        <div class="faq-layout">
+          <div>
+            <h2 class="section-head__title">Admissions and lab batch questions</h2>
+          </div>
+
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary>
+                <span>How long do tracks run?</span>
+                <svg class="faq-item__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M12 5v14"/><path d="M5 12h14"/>
+                </svg>
+              </summary>
+              <div class="faq-item__body">
+                4 weeks (Data, UI/UX, Drones), 5 to 6 weeks (Python, Java, Web, Mobile, Robotics, PCB) or 8 weeks (AI, ROS 2).
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span>Can professionals or faculty enquire?</span>
+                <svg class="faq-item__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M12 5v14"/><path d="M5 12h14"/>
+                </svg>
+              </summary>
+              <div class="faq-item__body">
+                Yes. Choose your role below for individual or institutional schedules.
+              </div>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span>How are fees shared?</span>
+                <svg class="faq-item__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M12 5v14"/><path d="M5 12h14"/>
+                </svg>
+              </summary>
+              <div class="faq-item__body">
+                Call +91 98421 81701 or enquire below for timings and fees.
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--wide" id="contact">
+      <div class="container">
+        <div class="contact-layout">
+          <div class="contact-info">
+            <h2 class="section-head__title">Enquire at our Anna Nagar lab</h2>
+            <p class="section-head__lead">Visit Madurai or send an enquiry; responses within 24 hours.</p>
+
+            <dl class="contact-dl">
+              <div>
+                <dt>Phone</dt>
+                <dd><a href="tel:+919842181701">+91 98421 81701</a></dd>
+              </div>
+              <div>
+                <dt>Email</dt>
+                <dd><a href="mailto:innolitetechnology@gmail.com">innolitetechnology@gmail.com</a></dd>
+              </div>
+              <div>
+                <dt>Address</dt>
+                <dd>No 19, New LIG Colony, Anna Nagar, Madurai 625020</dd>
+              </div>
+              <div>
+                <dt>Map</dt>
+                <dd><a href="https://www.google.com/maps/search/?api=1&query=9.923933%2C78.149350" target="_blank" rel="noopener noreferrer">Google Maps</a></dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="enquiry-panel">
+            <form class="enquiry-form" data-enquiry-form data-endpoint="" novalidate>
+              <div class="field">
+                <label for="name">Name *</label>
+                <input id="name" name="name" type="text" autocomplete="name" placeholder="Arun Kumar" required aria-required="true" aria-describedby="err-name">
+                <p class="field__help" id="err-name" data-error-for="name" aria-live="polite"></p>
+              </div>
+
+              <div class="field">
+                <label for="email">Email *</label>
+                <input id="email" name="email" type="email" autocomplete="email" placeholder="name@example.com" required aria-required="true" aria-describedby="err-email">
+                <p class="field__help" id="err-email" data-error-for="email" aria-live="polite"></p>
+              </div>
+
+              <div class="field">
+                <label for="phone">Phone *</label>
+                <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+91 98421 81701" required aria-required="true" aria-describedby="err-phone">
+                <p class="field__help" id="err-phone" data-error-for="phone" aria-live="polite"></p>
+              </div>
+
+              <div class="field">
+                <label for="role">Role</label>
+                <select id="role" name="role">
+                  <option value="student">Student</option>
+                  <option value="professional">Professional</option>
+                  <option value="institution">Institution</option>
+                </select>
+                <p class="field__help" aria-live="polite"></p>
+              </div>
+
+              <div class="field field--full">
+                <label for="course">Program *</label>
+                <select id="course" name="course" required aria-required="true" aria-describedby="err-course">
+                  <option value="">Choose program</option>
+                  <option value="Artificial Intelligence (AI)">Artificial Intelligence (AI)</option>
+                  <option value="Robotics">Robotics</option>
+                  <option value="ROS 2 (Robot Operating System)">ROS 2 (Robot Operating System)</option>
+                  <option value="Java Development">Java Development</option>
+                  <option value="Python Development">Python Development</option>
+                  <option value="Website Development">Website Development</option>
+                  <option value="Mobile App Development">Mobile App Development</option>
+                  <option value="Data Analytics">Data Analytics</option>
+                  <option value="UI/UX Design">UI/UX Design</option>
+                  <option value="PCB Designing & Embedded Systems">PCB Designing &amp; Embedded Systems</option>
+                  <option value="Drone Technology">Drone Technology</option>
+                </select>
+                <p class="field__help" id="err-course" data-error-for="course" aria-live="polite"></p>
+              </div>
+
+              <div class="field field--full">
+                <label for="message">Notes</label>
+                <textarea id="message" name="message" placeholder="Timing or batch size"></textarea>
+              </div>
+
+              <div class="form-actions">
+                <span class="form-note">Demo only; nothing is sent.</span>
+                <button class="btn" type="submit">Enquire</button>
+              </div>
+            </form>
+
+            <div class="demo-result" data-demo-result hidden tabindex="-1" role="status" aria-live="polite">
+              <h3 class="demo-result__title">Demo validated</h3>
+              <p data-demo-summary></p>
+              <button class="btn btn--quiet" type="button" data-demo-reset>Reset</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="#main" aria-label="InnoLite Technologies home">
+            <img class="brand__mark" src="./assets/innolite/innolite-logo-160.png" width="36" height="36" alt="">
+            <span>InnoLite Technologies</span>
+          </a>
+          <p>AI, robotics and software training, Madurai.</p>
+        </div>
+
+        <div class="footer-cols">
+          <div>
+            <p class="footer-heading">Sections</p>
+            <ul class="footer-list">
+              <li><a href="#about">About</a></li>
+              <li><a href="#courses">Programs</a></li>
+              <li><a href="#audience">Teams</a></li>
+              <li><a href="#workflow">Methodology</a></li>
+              <li><a href="#faq">FAQ</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <p class="footer-heading">Connect</p>
+            <ul class="footer-list">
+              <li><a href="tel:+919842181701">+91 98421 81701</a></li>
+              <li><a href="mailto:innolitetechnology@gmail.com">innolitetechnology@gmail.com</a></li>
+              <li><a href="https://www.linkedin.com/in/nexus-innolite-b96372422" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+              <li><a href="https://www.instagram.com/innolite_technologies" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>InnoLite Technologies, Madurai</span>
+        <a href="#main">Top</a>
+        <p class="footer-credits" data-credits>
+          Photos:
+          <a href="https://commons.wikimedia.org/wiki/File:Soldering_a_0805.jpg" target="_blank" rel="noopener noreferrer">Aisart</a>,
+          <a href="https://commons.wikimedia.org/wiki/File:CanoScan_5600F_main_PCB_top_view.jpg" target="_blank" rel="noopener noreferrer">Mister rf</a>,
+          <a href="https://commons.wikimedia.org/wiki/File:Silicon_chip_from_a_computer_laser_mouse_under_a_microscope_50%D1%85.jpg" target="_blank" rel="noopener noreferrer">A. Klepnev</a>,
+          <a href="https://commons.wikimedia.org/wiki/File:ASUS_ROG_Strix_G15_(G513QY-HQ012T)-top_keyboard_WASD_PNr%C2%B00888.jpg" target="_blank" rel="noopener noreferrer">D-Kuru</a> (Wikimedia).
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <dialog class="course-dialog" data-course-dialog aria-labelledby="dialog-title">
+    <div class="course-dialog__head">
+      <div>
+        <h3 class="course-dialog__title" id="dialog-title" data-dialog-title>Track Title</h3>
+        <span class="course-card__tag course-card__tag--star" data-dialog-badge>Track</span>
+      </div>
+      <button class="icon-toggle" type="button" data-dialog-close aria-label="Close track brief">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <path d="M18 6 6 18"/><path d="m6 6 12 12"/>
+        </svg>
+      </button>
+    </div>
+    <p class="course-dialog__duration" data-dialog-duration></p>
+    <p class="course-dialog__summary" data-dialog-summary></p>
+    <ul class="course-dialog__tools" data-dialog-tools></ul>
+    <div class="course-dialog__foot">
+      <button class="btn" type="button" data-dialog-enquire>Enquire about this track</button>
+    </div>
+  </dialog>
+
+  <script src="./js/theme.js"></script>
+  <script src="./js/data.js"></script>
+  <script src="./js/courses.js"></script>
+  <script src="./js/audience.js"></script>
+  <script src="./js/form.js"></script>
+  <script src="./js/main.js"></script>
+</body>
+</html>
